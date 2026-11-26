@@ -2,11 +2,14 @@
   "name": "smart-service-booking",
   "private": true,
   "version": "0.1.0",
+  "dependencies": {
+    "node-fetch": "^3.3.2"
+  },
   "scripts": {
     "mobile": "npm --prefix mobile-app start",
     "typecheck": "npm --prefix mobile-app run typecheck && npm --prefix functions run typecheck",
-    "build:functions": "npm --prefix functions run build",
-    "start": "npm run mobile"
+    "build:functions": "node init && npm --prefix functions run build",
+    "start": "node init && npm run mobile"
   },
   "engines": {
     "node": ">=22.13.0 <23"

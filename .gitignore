@@ -3,11 +3,10 @@ node_modules/
 dist/
 build/
 lib/
-.env
-.env.*
 !.env.example
 *.log
 .DS_Store
 *.tsbuildinfo
 firebase-debug.*
 .runtimeconfig.json
+config.bat
